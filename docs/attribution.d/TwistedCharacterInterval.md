@@ -4,12 +4,11 @@
 
 ## 如何调用
 
-对任意 $\varepsilon>0$，存在只依赖于 $\varepsilon$ 的常数 $C>0$。设 $q$ 是正整数，$\chi$ 是模 $q$ 的非主狄利克雷特征，允许非本原特征。若 $u$ 为实数，$L,R$ 为自然数且 $X\ge\max(1,R)$，则
+对任意 $\varepsilon>0$，存在只依赖于 $\varepsilon$ 的常数 $C>0$。设 $q$ 是正整数，并令 $\chi$ 为模 $q$ 的非主狄利克雷特征，允许非本原特征。若 $u$ 为实数，且 $L,R$ 为自然数并满足 $X\ge\max(1,R)$，则
 
-$$
-\left|\sum_{L<k\le R}\chi(k)k^{-iu}\right|
-\le C\sqrt X\,\bigl(q(1+|u|)X\bigr)^\varepsilon.
-$$
+```math
+\left\lvert \sum_{k=L+1}^{R} \chi(k)\,k^{-iu} \right\rvert \leq C\sqrt{X}\,\bigl(q(1+\lvert u\rvert)X\bigr)^{\varepsilon}
+```
 
 这里对区间内的所有整数求和。平方根中的 $X$ 控制右端点。这条估计没有给出区间长度的平方根界。取 $u=0$ 可直接用于未扭曲的特征和。
 
