@@ -2,7 +2,7 @@
   "id": "TwistedCharacterInterval",
   "kind": "lean",
   "stage": "major-arcs",
-  "summary": "任意非主狄利克雷特征在 (L,R] 上乘以 k^(-iu) 后的区间和界。常数只依赖 ε，平方根取右端点上界 X。需要上游 Main、Littlewood 和半整数 Perron 模块。",
+  "summary": "在 GRH 下，给出任意非主狄利克雷特征在 (L,R] 上乘以 k^(-iu) 后的区间和界。GRH 由 Main 中的 LFunction_ne_zero_of_half_lt_re 提供。常数只依赖 ε，平方根取右端点上界 X。",
   "path": "lean/TwistedPrimeSumGRH/TwistedCharacterInterval.lean",
   "symbols": [
     "norm_sum_Ioc_le"
@@ -12,10 +12,7 @@
   ],
   "import": "TwistedPrimeSumGRH.TwistedCharacterInterval",
   "imports": [
-    "Mathlib",
     "Main",
-    "Conjectures.EmberEdisonNumberTheory.OeisLindelofDirichletFromGrh.Littlewood",
-    "Conjectures.EmberEdisonNumberTheory.HalfIntegerPerron.AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
-    "Conjectures.EmberEdisonNumberTheory.HalfIntegerPerron.AnalyticNumberTheory.DirichletSeries.PerronRectangle"
+    "TwistedPrimeSumGRH.TwistedCharacterIntervalOfGRH"
   ]
 }
